@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://raw.githubusercontent.com/fasttoys45-commits/SoundScope-releases/main/SoundScope-v1.0-arm64.apk",
-  "notes": "Initial release: Live FFT spectrum + waterfall spectrogram, bandpass + noise-floor isolation, YamNet general recognition, and custom sound pattern matching!"
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://raw.githubusercontent.com/fasttoys45-commits/SoundScope-releases/main/SoundScope-v1.1-arm64.apk",
+  "notes": "Added independent Speaker Recognition (Learn Voice), selectable Onset Align, Band Presets + Notch Reject, IFFT Audio Monitor (headphones), and Stereo Direction (L/C/R)!"
 }
